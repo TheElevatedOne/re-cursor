@@ -44,7 +44,6 @@ crosshair default
 diamond_cross cross
 diamond_cross cross
 dnd-ask default
-dnd-copy copy
 dnd-link default
 dnd-move default
 dnd-no-drop not-allowed
@@ -84,8 +83,6 @@ left_ptr_watch progress
 left_side left-arrow
 left_tee default
 link alias
-ll_angle bottom_left_corner
-lr_angle bottom_right_corner
 move dnd-move
 n-resize size_ver
 ne-resize size_bdiag
@@ -132,9 +129,7 @@ top_left_corner size_fdiag
 top_right_corner size_bdiag
 top_side up-arrow
 top_tee default
-ul_angle top_left_corner
 up-arrow default
-ur_angle top_right_corner
 v_double_arrow sb_v_double_arrow
 v_double_arrow size_ver
 vertical-text text
@@ -148,3 +143,4 @@ X_cursor x-cursor
 xterm text
 zoom-in default
 zoom-out default
+all-resize fleur
