@@ -76,6 +76,16 @@ And with that, my journey in the world of open source began.
     -   **Bibata Modern Classic:** Black and rounded edge bibata cursors.
     -   **Bibata Original Ice:** White and sharp edge bibata cursors.
     -   **Bibata Modern Ice:** White and rounded edge bibata cursors.
+    -   **Bibata Original Ruby:** Red and sharp edge bibata cursors.
+    -   **Bibata Modern Ruby:** Red and rounded edge bibata cursors.
+    -   **Bibata Original Emerald:** Green and sharp edge bibata cursors.
+    -   **Bibata Modern Emerald:** Green and rounded edge bibata cursors.
+    -   **Bibata Original Sapphire:** Blue and sharp edge bibata cursors.
+    -   **Bibata Modern Sapphire:** Blue and rounded edge bibata cursors.
+    -   **Bibata Original Amethyst:** Violet and sharp edge bibata cursors.
+    -   **Bibata Modern Amethyst:** Violet and rounded edge bibata cursors.
+    -   **Bibata Original Rose:** Pink and sharp edge bibata cursors.
+    -   **Bibata Modern Rose:** Pink and rounded edge bibata cursors.
 -   Right Hand
     -   **Bibata Original Amber Right:** Yellowish and sharp edge right-hand bibata cursors.
     -   **Bibata Modern Amber Right:** Yellowish and rounded edge right-hand bibata cursors.
@@ -83,6 +93,16 @@ And with that, my journey in the world of open source began.
     -   **Bibata Modern Classic Right:** Black and rounded edge right-hand bibata cursors.
     -   **Bibata Original Ice Right:** White and sharp edge right-hand bibata cursors.
     -   **Bibata Modern Ice Right:** White and rounded edge right-hand bibata cursors.
+    -   **Bibata Original Ruby Right:** Red and sharp edge right-hand bibata cursors.
+    -   **Bibata Modern Ruby Right:** Red and rounded edge right-hand bibata cursors.
+    -   **Bibata Original Emerald Right:** Green and sharp edge right-hand bibata cursors.
+    -   **Bibata Modern Emerald Right:** Green and rounded edge right-hand bibata cursors.
+    -   **Bibata Original Sapphire Right:** Blue and sharp edge right-hand bibata cursors.
+    -   **Bibata Modern Sapphire Right:** Blue and rounded edge right-hand bibata cursors.
+    -   **Bibata Original Amethyst Right:** Violet and sharp edge right-hand bibata cursors.
+    -   **Bibata Modern Amethyst Right:** Violet and rounded edge right-hand bibata cursors.
+    -   **Bibata Original Rose Right:** Pink and sharp edge right-hand bibata cursors.
+    -   **Bibata Modern Rose Right:** Pink and rounded edge right-hand bibata cursors.
 
 ## Cursor Sizes
 
@@ -129,6 +149,36 @@ And with that, my journey in the world of open source began.
 -   Base Color - `#FFFFFF` (White)
 -   Outline Color - `#000000` (Black)
 -   Watch Background Color - `#FFFFFF` (White)
+
+### Bibata Ruby
+
+-   Base Color - `#E5383B`
+-   Outline Color - `#FFFFFF` (White)
+-   Watch Background Color - `#2B0709`
+
+### Bibata Emerald
+
+-   Base Color - `#1FAF6B`
+-   Outline Color - `#FFFFFF` (White)
+-   Watch Background Color - `#04261A`
+
+### Bibata Sapphire
+
+-   Base Color - `#2F7BF5`
+-   Outline Color - `#FFFFFF` (White)
+-   Watch Background Color - `#06183A`
+
+### Bibata Amethyst
+
+-   Base Color - `#8B5CF6`
+-   Outline Color - `#FFFFFF` (White)
+-   Watch Background Color - `#1C0E40`
+
+### Bibata Rose
+
+-   Base Color - `#F0568C`
+-   Outline Color - `#FFFFFF` (White)
+-   Watch Background Color - `#3A0A1E`
 
 ## How to get it
 
