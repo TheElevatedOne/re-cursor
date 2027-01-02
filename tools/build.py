@@ -73,6 +73,8 @@ WIN_ROLES = {
     "Grabbing": ["dnd-move"],
     "Zoom-in": ["zoom-in"],
     "Zoom-out": ["zoom-out"],
+    "Pin": ["pin"],
+    "Person": ["person"],
 }
 FOLDER_PX = {"x1": 32, "x1_25": 40, "x1_5": 48, "x2": 64}
 
@@ -160,10 +162,14 @@ def build_xcursor(out, name, svg, config_dir, links, tmp):
     cursors.mkdir(parents=True, exist_ok=True)
     for cfg in sorted(config_dir.glob("*.cursor")):
         run([tool("xcursorgen"), "-p", tmp, cfg, cursors / cfg.name.removesuffix(".cursor")])
-    for line in links.read_text().splitlines():
-        p = line.split()
-        if len(p) == 2 and not (cursors / p[0]).exists() and (cursors / p[1]).exists():
-            os.symlink(p[1], cursors / p[0])
+    pairs = [p for p in (line.split() for line in links.read_text().splitlines()) if len(p) == 2]
+    made = True
+    while made:  # a link may point to a link that comes later in the list
+        made = False
+        for link, target in pairs:
+            if not (cursors / link).exists() and (cursors / target).exists():
+                os.symlink(target, cursors / link)
+                made = True
     (out / "index.theme").write_text(f"[Icon Theme]\nName={name}\n")
     (out / "cursor.theme").write_text(f"[Icon Theme]\nName={name}\nInherits={out.name}\n")
 
