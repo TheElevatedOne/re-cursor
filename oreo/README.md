@@ -28,6 +28,22 @@ Note that on a i3 desktop processor, this might take 15 minutes to build all the
 
 3. Choose a theme in the Settings or in the Tweaks tool.
 
+### Windows
+
+1. Install dependencies:
+
+    - inkscape
+    - ctgen, from [clickgen](https://github.com/ful1e5/clickgen): `pip install clickgen`
+
+2. Run the following commands:
+
+    ```
+    ruby generator/convert.rb
+    bash build-win.sh
+    ```
+
+3. Each theme lands in `dist/<theme>-Windows`. Copy the folder to Windows, right-click `install.inf` and choose Install, then pick the scheme in the mouse settings.
+
 ### Generate user defined colours:
 
 1. Install dependencies:

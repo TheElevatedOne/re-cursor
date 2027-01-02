@@ -1,0 +1,145 @@
+# Windows cursors of Oreo, built by build-win.sh with ctgen (clickgen).
+# Hotspots are the ones of src/config/*.cursor, for bitmaps of 256 pixels.
+
+[theme]
+name = 'Oreo Windows Cursors'
+comment = 'design by varlesh'
+website = 'https://github.com/varlesh/oreo-cursors'
+
+[config]
+bitmaps_dir = '' # given by build-win.sh with `ctgen -d <path>`
+out_dir = 'dist'
+platforms = 'windows'
+
+[cursors]
+[cursors.fallback_settings]
+win_sizes = [32, 48, 64, 96, 128]
+x_hotspot = 128
+y_hotspot = 128
+win_delay = 2
+
+[cursors.default]
+png = 'default.png'
+x_hotspot = 64
+y_hotspot = 8
+win_name = 'Pointer'
+
+[cursors.help]
+png = 'help.png'
+x_hotspot = 64
+y_hotspot = 8
+win_name = 'Help'
+
+[cursors.progress]
+png = 'progress-*.png'
+x_hotspot = 64
+y_hotspot = 8
+win_name = 'Work'
+
+[cursors.wait]
+png = 'wait-*.png'
+x_hotspot = 120
+y_hotspot = 120
+win_name = 'Busy'
+
+[cursors.crosshair]
+png = 'crosshair.png'
+x_hotspot = 120
+y_hotspot = 120
+win_name = 'Cross'
+
+[cursors.text]
+png = 'text.png'
+x_hotspot = 120
+y_hotspot = 120
+win_name = 'Text'
+
+[cursors.pencil]
+png = 'pencil.png'
+x_hotspot = 40
+y_hotspot = 208
+win_name = 'Handwriting'
+
+[cursors.not-allowed]
+png = 'not-allowed.png'
+x_hotspot = 120
+y_hotspot = 120
+win_name = 'Unavailable'
+
+[cursors.size_ver]
+png = 'size_ver.png'
+x_hotspot = 120
+y_hotspot = 120
+win_name = 'Vert'
+
+[cursors.size_hor]
+png = 'size_hor.png'
+x_hotspot = 120
+y_hotspot = 120
+win_name = 'Horz'
+
+[cursors.size_fdiag]
+png = 'size_fdiag.png'
+x_hotspot = 120
+y_hotspot = 120
+win_name = 'Dgn1'
+
+[cursors.size_bdiag]
+png = 'size_bdiag.png'
+x_hotspot = 120
+y_hotspot = 120
+win_name = 'Dgn2'
+
+[cursors.fleur]
+png = 'fleur.png'
+x_hotspot = 120
+y_hotspot = 120
+win_name = 'Move'
+
+[cursors.up-arrow]
+png = 'up-arrow.png'
+x_hotspot = 120
+y_hotspot = 120
+win_name = 'Alternate'
+
+[cursors.pointer]
+png = 'pointer.png'
+x_hotspot = 104
+y_hotspot = 32
+win_name = 'Link'
+
+[cursors.pin]
+png = 'pin.png'
+x_hotspot = 64
+y_hotspot = 8
+win_name = 'Pin'
+
+[cursors.person]
+png = 'person.png'
+x_hotspot = 64
+y_hotspot = 8
+win_name = 'Person'
+
+[cursors.openhand]
+png = 'openhand.png'
+x_hotspot = 120
+y_hotspot = 120
+win_name = 'Pan'
+
+[cursors.dnd-move]
+png = 'dnd-move.png'
+x_hotspot = 120
+y_hotspot = 120
+win_name = 'Grabbing'
+
+[cursors.zoom-in]
+png = 'zoom-in.png'
+x_hotspot = 120
+y_hotspot = 120
+win_name = 'Zoom-in'
+
+[cursors.zoom-out]
+png = 'zoom-out.png'
+x_hotspot = 120
+y_hotspot = 120
+win_name = 'Zoom-out'
