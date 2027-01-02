@@ -144,3 +144,6 @@ xterm text
 zoom-in default
 zoom-out default
 all-resize fleur
+dnd_no_drop dnd-no-drop
+pointer-move dnd-move
+zoom zoom-in

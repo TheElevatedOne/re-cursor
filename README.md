@@ -104,6 +104,7 @@ publishes a release on a tag.
 - Bibata: the cursors `all-scroll`, `col-resize`, `row-resize`, `cell` and `color-picker`, five new colours, and a
   black border for all six colours.
 - Oreo: the cursors `dnd-copy`, `pin`, `person` and the four angle cursors, six new colours, and a Windows build.
+- Every theme has every cursor name that CSS, Adwaita and Breeze use.
 - Vimix, Qogir, Colloid, Layan and Graphite: the cursors `pin` and `person`, 35 more cursor names as links, and builds
   for hyprcursor and Windows.
 

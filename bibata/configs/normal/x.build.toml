@@ -22,7 +22,7 @@ x11_name = 'all-scroll'
 [cursors.bd_double_arrow]
 png = 'bd_double_arrow.png'
 x11_name = 'bd_double_arrow'
-x11_symlinks = ["c7088f0f3e6c8088236ef8e1e3e70000", "nwse-resize", "size_fdiag"]
+x11_symlinks = ["size-fdiag", "c7088f0f3e6c8088236ef8e1e3e70000", "nwse-resize", "size_fdiag"]
 
 [cursors.bottom_left_corner]
 png = 'bottom_left_corner.png'
@@ -115,7 +115,7 @@ png = 'dnd_no_drop.png'
 x_hotspot = 100
 y_hotspot = 65
 x11_name = 'dnd_no_drop'
-x11_symlinks = ["no-drop"]
+x11_symlinks = ["dnd-no-drop", "no-drop"]
 
 [cursors.dnd-ask]
 png = 'dnd-ask.png'
@@ -144,7 +144,7 @@ x11_symlinks = ["dot_box_mask", "draped_box", "icon", "target"]
 [cursors.fd_double_arrow]
 png = 'fd_double_arrow.png'
 x11_name = 'fd_double_arrow'
-x11_symlinks = ["fcf1c3c7cd4491d801f1e1c78f100000", "nesw-resize", "size_bdiag"]
+x11_symlinks = ["size-bdiag", "fcf1c3c7cd4491d801f1e1c78f100000", "nesw-resize", "size_bdiag"]
 
 [cursors.grabbing]
 png = 'grabbing.png'
@@ -171,6 +171,7 @@ x_hotspot = 114
 y_hotspot = 18
 x11_name = 'hand2'
 x11_symlinks = [
+  "hand",
   "9d800788f1b08800ae810202380a0822",
   "e29285e634086352946a0e7090d73106",
   "pointer",
@@ -190,6 +191,7 @@ x_hotspot = 55
 y_hotspot = 17
 x11_name = 'left_ptr_watch'
 x11_symlinks = [
+  "half-busy",
   "00000000000000020006000e7e9ffc3f",
   "08e8e1c95fe2fc01f976f1e063a24ccd",
   "3ecb610c1bf2410f44200f48c40d3599",
@@ -421,9 +423,22 @@ png = 'zoom-in.png'
 x_hotspot = 116
 y_hotspot = 116
 x11_name = 'zoom-in'
+x11_symlinks = ["zoom"]
 
 [cursors.zoom_out]
 png = 'zoom-out.png'
 x_hotspot = 116
 y_hotspot = 116
 x11_name = 'zoom-out'
+
+[cursors.person]
+png = 'person.png'
+x_hotspot = 55
+y_hotspot = 17
+x11_name = 'person'
+
+[cursors.pin]
+png = 'pin.png'
+x_hotspot = 55
+y_hotspot = 17
+x11_name = 'pin'
