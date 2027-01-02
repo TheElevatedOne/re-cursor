@@ -15,6 +15,10 @@ x_hotspot = 128
 y_hotspot = 128
 x11_delay = 40
 
+[cursors.all-scroll]
+png = 'all-scroll.png'
+x11_name = 'all-scroll'
+
 [cursors.bd_double_arrow]
 png = 'bd_double_arrow.png'
 x11_name = 'bd_double_arrow'
@@ -47,6 +51,10 @@ x_hotspot = 128
 y_hotspot = 230
 x11_name = 'bottom_tee'
 
+[cursors.cell]
+png = 'cell.png'
+x11_name = 'cell'
+
 [cursors.center_ptr]
 png = 'center_ptr.png'
 x_hotspot = 127
@@ -59,6 +67,17 @@ x_hotspot = 55
 y_hotspot = 17
 x11_name = 'circle'
 x11_symlinks = ['forbidden']
+
+[cursors.col-resize]
+png = 'col-resize.png'
+x11_name = 'col-resize'
+x11_symlinks = ["14fef782d02440884392942c11205230", "split_h"]
+
+[cursors.color-picker]
+png = 'color-picker.png'
+x_hotspot = 43
+y_hotspot = 213
+x11_name = 'color-picker'
 
 [cursors.context-menu]
 png = 'context-menu.png'
@@ -219,7 +238,7 @@ x11_name = 'move'
 x11_symlinks = [
   "4498f0e0c1937ffe01fd06f973665830",
   "9081237383d90e509aa00f00170e968f",
-  "all-scroll",
+  "all-resize",
   "fleur",
   "size_all"
 ]
@@ -234,7 +253,6 @@ x11_symlinks = ['draft']
 [cursors.plus]
 png = 'plus.png'
 x11_name = 'plus'
-x11_symlinks = ['cell']
 
 [cursors.pointer-move]
 png = 'pointer-move.png'
@@ -275,6 +293,11 @@ x_hotspot = 29
 y_hotspot = 128
 x11_name = 'right_tee'
 
+[cursors.row-resize]
+png = 'row-resize.png'
+x11_name = 'row-resize'
+x11_symlinks = ["2870a09082c103050810ffdffffe0204", "split_v"]
+
 [cursors.sb_down_arrow]
 png = 'sb_down_arrow.png'
 x_hotspot = 128
@@ -288,12 +311,10 @@ x11_name = 'sb_h_double_arrow'
 x11_symlinks = [
   "028006030e0e7ebffc7f7070c0600140",
   "14fef782d02440884392942c1120523",
-  "col-resize",
   "ew-resize",
   "h_double_arrow",
   "size-hor",
   "size_hor",
-  "split_h",
 ]
 
 [cursors.sb_left_arrow]
@@ -322,20 +343,16 @@ png = 'sb_v_double_arrow.png'
 x11_name = 'sb_v_double_arrow'
 x11_symlinks = [
   "00008160000006810000408080010102",
-  "2870a09082c103050810ffdffffe0204",
   "double_arrow",
   "ns-resize",
-  "row-resize",
   "size-ver",
   "size_ver",
-  "split_v",
   "v_double_arrow",
 ]
 
 [cursors.tcross]
 png = 'tcross.png'
 x11_name = 'tcross'
-x11_symlinks = ['color-picker']
 
 [cursors.top_left_corner]
 png = 'top_left_corner.png'
