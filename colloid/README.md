@@ -1,41 +1,63 @@
 # Colloid cursors
 
-> Part of [re-cursor](../README.md). The prebuilt `dist` folders of the upstream are not kept here: take a
-> [release](https://github.com/TheElevatedOne/re-cursor/releases) or build with `python tools/build.py colloid`.
+![Made with Claude](https://img.shields.io/badge/CLAUDE-VIBECODED?style=for-the-badge&logo=claude&label=VIBECODED&labelColor=%23333333&color=%23de7356)
 
-This is an x-cursor theme inspired by Colloid theme and
-based on [capitaine-cursors](https://github.com/keeferrourke/capitaine-cursors).
+The cursors of the Colloid icon theme for Linux, hyprcursor and Windows, in light and dark.
 
-## Installation
-To install the cursor theme simply copy the compiled theme to your icons
-directory. For local user installation:
+This folder is part of [re-cursor](../README.md). The other themes and the releases are there.
 
-```
-python ../tools/build.py colloid --only linux --install
-```
+![Colloid cursors in all variants](../previews/colloid.png)
 
-For system-wide installation for all users:
+## Variants
 
-```
-sudo python ../tools/build.py colloid --only linux --install /usr/share/icons
-```
+| Theme folder | Look |
+| --- | --- |
+| `Colloid-cursors` | light |
+| `Colloid-dark-cursors` | dark |
 
-Then set the theme with your preferred desktop tools.
+Linux sizes: 24, 30, 36 and 48 px. Windows sizes: 32, 48, 64, 96 and 128 px.
 
-## Building from source
+## Install
 
-`xorg-xcursorgen` and `inkscape` are required depends
+Take the files from the [releases](https://github.com/TheElevatedOne/re-cursor/releases): `re-cursor-colloid-<version>-<system>`, each with a `.sha256`.
 
-You'll find everything you need to build and modify this cursor set in
-the `src/` directory. To build the xcursor theme from the SVG source
-run:
+- **Linux** (`-linux.tar.xz`): unpack it into `~/.local/share/icons` and choose the theme in the settings of your desktop.
+- **hyprcursor** (`-hyprcursor.tar.xz`): unpack it into `~/.local/share/icons` too, then set `HYPRCURSOR_THEME` to the
+  name of the folder, for example `Colloid-cursors`.
+- **Windows** (`-windows.zip`): unpack it, right-click `install.inf` in the folder of a theme and choose Install. Then
+  pick the scheme in the mouse settings.
 
-```
-python ../tools/build.py colloid
+```sh
+mkdir -p ~/.local/share/icons
+tar -xf re-cursor-colloid-1.0.1-linux.tar.xz -C ~/.local/share/icons
 ```
 
-This will generate the pixmaps and appropriate aliases.
-The freshly compiled cursor theme will be located in `../dist/colloid/`
+## Build
 
-## Preview
-![01](preview.png)
+Run the build tool from the root of the repository. It needs `rsvg-convert`, `xcursorgen`, `ctgen` (clickgen 2.2.5)
+and, for hyprcursor, `hyprcursor-util` with `xcur2png`.
+
+```sh
+python tools/build.py colloid                            # linux, hyprcursor and windows into dist/colloid/
+python tools/build.py colloid --only linux --install     # build and copy to ~/.local/share/icons
+```
+
+## Changed from upstream
+
+- New cursors `pin` and `person`, drawn from the `copy` cursor of each variant.
+- About 40 more cursor names as links (`tcross`, `dnd-ask`, `all-resize`, `size-hor` and others), so the theme has every
+  name that CSS, Adwaita and Breeze use.
+- Builds for hyprcursor and Windows. Upstream builds only XCursor.
+- `build.sh`, `install.sh` and the prebuilt `dist` folders are gone: `tools/build.py` makes the themes.
+
+## Sources
+
+- `src/svg*/`: one folder of SVG files per variant, 32 x 32 units.
+- `src/config/*.cursor`: sizes, hotspots and frames of each cursor, in the format of `xcursorgen`.
+- `src/cursorList`: the links, one `name target` per line.
+
+## Credits and licence
+
+By [vinceliuice](https://github.com/vinceliuice). Upstream: `cursors` of [Colloid-icon-theme](https://github.com/vinceliuice/Colloid-icon-theme) at `ceac660`.
+
+Licence: GPL-3.0, see [`LICENSE`](LICENSE). The cursors added here have the same licence.

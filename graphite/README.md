@@ -1,38 +1,65 @@
 # Graphite cursors
 
-> Part of [re-cursor](../README.md). The prebuilt `dist` folders of the upstream are not kept here: take a
-> [release](https://github.com/TheElevatedOne/re-cursor/releases) or build with `python tools/build.py graphite`.
+![Made with Claude](https://img.shields.io/badge/CLAUDE-VIBECODED?style=for-the-badge&logo=claude&label=VIBECODED&labelColor=%23333333&color=%23de7356)
 
-This is an x-cursor theme inspired by [Graphite gtk theme](https://github.com/vinceliuice/Graphite-gtk-theme)
+Cursors of the Graphite theme for Linux, hyprcursor and Windows, in light and dark, each also in Nord colours.
 
-## Installation
-To install the cursor theme simply copy the compiled theme to your icons
-directory. For local user installation:
+This folder is part of [re-cursor](../README.md). The other themes and the releases are there.
 
+![Graphite cursors in all variants](../previews/graphite.png)
+
+## Variants
+
+| Theme folder | Look |
+| --- | --- |
+| `Graphite-light-cursors` | light |
+| `Graphite-dark-cursors` | dark |
+| `Graphite-light-nord-cursors` | light, Nord colours |
+| `Graphite-dark-nord-cursors` | dark, Nord colours |
+
+Linux sizes: 24, 30, 36 and 48 px. Windows sizes: 32, 48, 64, 96 and 128 px.
+
+## Install
+
+Take the files from the [releases](https://github.com/TheElevatedOne/re-cursor/releases): `re-cursor-graphite-<version>-<system>`, each with a `.sha256`.
+
+- **Linux** (`-linux.tar.xz`): unpack it into `~/.local/share/icons` and choose the theme in the settings of your desktop.
+- **hyprcursor** (`-hyprcursor.tar.xz`): unpack it into `~/.local/share/icons` too, then set `HYPRCURSOR_THEME` to the
+  name of the folder, for example `Graphite-dark-cursors`.
+- **Windows** (`-windows.zip`): unpack it, right-click `install.inf` in the folder of a theme and choose Install. Then
+  pick the scheme in the mouse settings.
+
+```sh
+mkdir -p ~/.local/share/icons
+tar -xf re-cursor-graphite-1.0.1-linux.tar.xz -C ~/.local/share/icons
 ```
-python ../tools/build.py graphite --only linux --install
+
+## Build
+
+Run the build tool from the root of the repository. It needs `rsvg-convert`, `xcursorgen`, `ctgen` (clickgen 2.2.5)
+and, for hyprcursor, `hyprcursor-util` with `xcur2png`.
+
+```sh
+python tools/build.py graphite                            # linux, hyprcursor and windows into dist/graphite/
+python tools/build.py graphite --only linux --install     # build and copy to ~/.local/share/icons
 ```
 
-For system-wide installation for all users:
+## Changed from upstream
 
-```
-sudo python ../tools/build.py graphite --only linux --install /usr/share/icons
-```
+- New cursors `pin` and `person`, drawn from the `copy` cursor of each variant.
+- About 40 more cursor names as links (`tcross`, `dnd-ask`, `all-resize`, `size-hor` and others), so the theme has every
+  name that CSS, Adwaita and Breeze use.
+- Builds for hyprcursor and Windows. Upstream builds only XCursor.
+- `build.sh`, `install.sh` and the prebuilt `dist` folders are gone: `tools/build.py` makes the themes.
 
-Then set the theme with your preferred desktop tools.
+## Sources
 
-## Building from source
-You'll find everything you need to build and modify this cursor set in
-the `src/` directory. To build the xcursor theme from the SVG source
-run:
+- `src/svg*/`: one folder of SVG files per variant, 32 x 32 units.
+- `src/config/*.cursor`: sizes, hotspots and frames of each cursor, in the format of `xcursorgen`.
+- `src/cursorList`: the links, one `name target` per line.
 
-```
-python ../tools/build.py graphite
-```
+## Credits and licence
 
-This will generate the pixmaps and appropriate aliases.
-The freshly compiled cursor theme will be located in `../dist/graphite/`
+By [vinceliuice](https://github.com/vinceliuice). Upstream: [Graphite-cursors](https://github.com/vinceliuice/Graphite-cursors) at `0249b10`.
 
-## Preview
-![normal](preview-normal.png)
-![nord](preview-nord.png)
+Licence: GPL-3.0, see [`LICENSE`](LICENSE). The cursors added here have the same licence.

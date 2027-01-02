@@ -1,45 +1,64 @@
 # Layan cursors
 
-> Part of [re-cursor](../README.md). The prebuilt `dist` folders of the upstream are not kept here: take a
-> [release](https://github.com/TheElevatedOne/re-cursor/releases) or build with `python tools/build.py layan`.
+![Made with Claude](https://img.shields.io/badge/CLAUDE-VIBECODED?style=for-the-badge&logo=claude&label=VIBECODED&labelColor=%23333333&color=%23de7356)
 
-This is an x-cursor theme inspired by layan gtk theme and
-based on [capitaine-cursors](https://github.com/keeferrourke/capitaine-cursors).
+Rounded cursors with a colour gradient for Linux, hyprcursor and Windows.
 
-## Windows Version
-You can get the original Layan Cursors Windows port here - [Layan-Cursors-for-windows](https://github.com/emaxoda/Layan-cursors-for-Windows)
+This folder is part of [re-cursor](../README.md). The other themes and the releases are there.
 
-You can get the Layan Cursors bordered version for Windows here - [Layan Bordered White Cursors for Windows](https://github.com/RandomPenguin1778/Layan-White-Cursors-Windows-Port)
+![Layan cursors in all variants](../previews/layan.png)
 
-## Installation
-To install the cursor theme simply copy the compiled theme to your icons
-directory. For local user installation:
+## Variants
 
-```
-python ../tools/build.py layan --only linux --install
-```
+| Theme folder | Look |
+| --- | --- |
+| `Layan-cursors` | gradient |
+| `Layan-border-cursors` | gradient with a white border |
+| `Layan-white-cursors` | white with a gradient border |
 
-For system-wide installation for all users:
+Linux sizes: 24, 30, 36 and 48 px. Windows sizes: 32, 48, 64, 96 and 128 px.
 
-```
-sudo python ../tools/build.py layan --only linux --install /usr/share/icons
-```
+## Install
 
-Then set the theme with your preferred desktop tools.
+Take the files from the [releases](https://github.com/TheElevatedOne/re-cursor/releases): `re-cursor-layan-<version>-<system>`, each with a `.sha256`.
 
-## Building from source
-You'll find everything you need to build and modify this cursor set in
-the `src/` directory. To build the xcursor theme from the SVG source
-run:
+- **Linux** (`-linux.tar.xz`): unpack it into `~/.local/share/icons` and choose the theme in the settings of your desktop.
+- **hyprcursor** (`-hyprcursor.tar.xz`): unpack it into `~/.local/share/icons` too, then set `HYPRCURSOR_THEME` to the
+  name of the folder, for example `Layan-cursors`.
+- **Windows** (`-windows.zip`): unpack it, right-click `install.inf` in the folder of a theme and choose Install. Then
+  pick the scheme in the mouse settings.
 
-```
-python ../tools/build.py layan
+```sh
+mkdir -p ~/.local/share/icons
+tar -xf re-cursor-layan-1.0.1-linux.tar.xz -C ~/.local/share/icons
 ```
 
-This will generate the pixmaps and appropriate aliases.
-The freshly compiled cursor theme will be located in `../dist/layan/`
+## Build
 
-## Preview
-![Layan](preview.png)
-![Layan](preview-border.png)
-![Layan](preview-white.png)
+Run the build tool from the root of the repository. It needs `rsvg-convert`, `xcursorgen`, `ctgen` (clickgen 2.2.5)
+and, for hyprcursor, `hyprcursor-util` with `xcur2png`.
+
+```sh
+python tools/build.py layan                            # linux, hyprcursor and windows into dist/layan/
+python tools/build.py layan --only linux --install     # build and copy to ~/.local/share/icons
+```
+
+## Changed from upstream
+
+- New cursors `pin` and `person`, drawn from the `copy` cursor of each variant.
+- About 40 more cursor names as links (`tcross`, `dnd-ask`, `all-resize`, `size-hor` and others), so the theme has every
+  name that CSS, Adwaita and Breeze use.
+- Builds for hyprcursor and Windows. Upstream builds only XCursor.
+- `build.sh`, `install.sh` and the prebuilt `dist` folders are gone: `tools/build.py` makes the themes.
+
+## Sources
+
+- `src/svg*/`: one folder of SVG files per variant, 32 x 32 units.
+- `src/config/*.cursor`: sizes, hotspots and frames of each cursor, in the format of `xcursorgen`.
+- `src/cursorList`: the links, one `name target` per line.
+
+## Credits and licence
+
+By [vinceliuice](https://github.com/vinceliuice). Upstream: [Layan-cursors](https://github.com/vinceliuice/Layan-cursors) at `b8c4689`.
+
+Licence: GPL-3.0, see [`LICENSE`](LICENSE). The cursors added here have the same licence.

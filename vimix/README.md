@@ -1,68 +1,63 @@
 # Vimix cursors
 
-> Part of [re-cursor](../README.md). The prebuilt `dist` folders of the upstream are not kept here: take a
-> [release](https://github.com/TheElevatedOne/re-cursor/releases) or build with `python tools/build.py vimix`.
+![Made with Claude](https://img.shields.io/badge/CLAUDE-VIBECODED?style=for-the-badge&logo=claude&label=VIBECODED&labelColor=%23333333&color=%23de7356)
 
-This is an x-cursor theme inspired by Materia design and
-based on [capitaine-cursors](https://github.com/keeferrourke/capitaine-cursors).
+Material cursors for Linux, hyprcursor and Windows, based on capitaine-cursors, in dark and white.
 
-## Installation
-To install the cursor theme simply copy the compiled theme to your icons
-directory. For local user installation:
+This folder is part of [re-cursor](../README.md). The other themes and the releases are there.
 
-```
-python ../tools/build.py vimix --only linux --install
-```
+![Vimix cursors in all variants](../previews/vimix.png)
 
-For system-wide installation for all users:
+## Variants
 
-```
-sudo python ../tools/build.py vimix --only linux --install /usr/share/icons
-```
+| Theme folder | Look |
+| --- | --- |
+| `Vimix-cursors` | dark |
+| `Vimix-white-cursors` | white |
 
-Then set the theme with your preferred desktop tools.
+Linux sizes: 24, 30, 36 and 48 px. Windows sizes: 32, 48, 64, 96 and 128 px.
 
-### Windows
+## Install
 
-The Windows build comes with an INF file to make installation easy.
+Take the files from the [releases](https://github.com/TheElevatedOne/re-cursor/releases): `re-cursor-vimix-<version>-<system>`, each with a `.sha256`.
 
- 1. Open `.windows/` folder in Explorer, and right click on `install.inf`.
- 1. Click 'Install' from the context menu, and authorise the modifications to your system.
- 1. Press the `Windows Key and R` at the same time and type `main.cpl` in the run promt and press `Ok`.
- 1. Go to `Pointers` and select `Vimix Cursors` under the Scheme category.
- 1. Click 'Apply'.
+- **Linux** (`-linux.tar.xz`): unpack it into `~/.local/share/icons` and choose the theme in the settings of your desktop.
+- **hyprcursor** (`-hyprcursor.tar.xz`): unpack it into `~/.local/share/icons` too, then set `HYPRCURSOR_THEME` to the
+  name of the folder, for example `Vimix-cursors`.
+- **Windows** (`-windows.zip`): unpack it, right-click `install.inf` in the folder of a theme and choose Install. Then
+  pick the scheme in the mouse settings.
 
-## Building from source
-You'll find everything you need to build and modify this cursor set in
-the `src/` directory. To build the xcursor theme from the SVG source
-run:
-
-```
-python ../tools/build.py vimix
+```sh
+mkdir -p ~/.local/share/icons
+tar -xf re-cursor-vimix-1.0.1-linux.tar.xz -C ~/.local/share/icons
 ```
 
-This will generate the pixmaps and appropriate aliases.
-The freshly compiled cursor theme will be located in `../dist/vimix/`
+## Build
 
-### Building depends requirement
-- xorg-xcursorgen.
-- python-cairosvg.
+Run the build tool from the root of the repository. It needs `rsvg-convert`, `xcursorgen`, `ctgen` (clickgen 2.2.5)
+and, for hyprcursor, `hyprcursor-util` with `xcur2png`.
 
-Fedora/RedHat distros:
+```sh
+python tools/build.py vimix                            # linux, hyprcursor and windows into dist/vimix/
+python tools/build.py vimix --only linux --install     # build and copy to ~/.local/share/icons
+```
 
-    dnf install xorg-xcursorgen python-cairosvg
+## Changed from upstream
 
-Ubuntu/Mint/Debian distros:
+- New cursors `pin` and `person`, drawn from the `copy` cursor of each variant.
+- About 40 more cursor names as links (`tcross`, `dnd-ask`, `all-resize`, `size-hor` and others), so the theme has every
+  name that CSS, Adwaita and Breeze use.
+- Builds for hyprcursor and Windows. Upstream builds only XCursor.
+- `build.sh`, `install.sh` and the prebuilt `dist` folders are gone: `tools/build.py` makes the themes.
 
-    sudo apt-get install xorg-xcursorgen python-cairosvg
+## Sources
 
-ArchLinux/Manjaro:
+- `src/svg*/`: one folder of SVG files per variant, 32 x 32 units.
+- `src/config/*.cursor`: sizes, hotspots and frames of each cursor, in the format of `xcursorgen`.
+- `src/cursorList`: the links, one `name target` per line.
 
-    pacman -S xorg-xcursorgen python-cairosvg
+## Credits and licence
 
-Other:
-Search for the engines in your distributions repository or install the depends from source.
+By [vinceliuice](https://github.com/vinceliuice). Upstream: [Vimix-cursors](https://github.com/vinceliuice/Vimix-cursors) at `9bc292f`.
 
-## Preview
-![Vimix](preview.png)
-![Vimix-white](preview-white.png)
+Licence: GPL-3.0, see [`LICENSE`](LICENSE). The cursors added here have the same licence.
