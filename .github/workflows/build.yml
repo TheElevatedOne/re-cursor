@@ -1,0 +1,89 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ['*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  version:
+    runs-on: ubuntu-24.04
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: v
+        run: |
+          version=$(tr -d '[:space:]' < VERSION)
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if [[ $GITHUB_REF == refs/tags/* ]]; then
+            top=$(grep -m1 '^## ' CHANGELOG.md | cut -c4-)
+            if [[ $GITHUB_REF_NAME != "$version" || $top != "$version" ]]; then
+              echo "::error::tag $GITHUB_REF_NAME, VERSION $version and CHANGELOG $top do not agree"
+              exit 1
+            fi
+          fi
+
+  build:
+    needs: version
+    runs-on: ubuntu-24.04
+    container: archlinux:base-devel-20261227.0.654923
+    strategy:
+      fail-fast: false
+      matrix:
+        theme: [bibata, oreo, vimix, qogir, colloid, layan, graphite]
+    env:
+      VERSION: ${{ needs.version.outputs.version }}
+    steps:
+      - name: Install the tools
+        run: |
+          pacman -Syu --noconfirm git librsvg xorg-xcursorgen python hyprcursor xcur2png zip
+          python -m venv /opt/venv
+          /opt/venv/bin/pip install clickgen==2.2.5
+          echo /opt/venv/bin >> "$GITHUB_PATH"
+      - uses: actions/checkout@v4
+      - name: Build
+        run: python tools/build.py "${{ matrix.theme }}" --out dist
+      - name: Pack
+        run: |
+          mkdir out
+          base="re-cursor-${{ matrix.theme }}-$VERSION"
+          tar -C "dist/${{ matrix.theme }}/linux" -cJf "out/$base-linux.tar.xz" .
+          tar -C "dist/${{ matrix.theme }}/hyprcursor" -cJf "out/$base-hyprcursor.tar.xz" .
+          (cd "dist/${{ matrix.theme }}/windows" && zip -qr "$GITHUB_WORKSPACE/out/$base-windows.zip" .)
+          cd out
+          for f in *; do sha256sum "$f" > "$f.sha256"; done
+          ls -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.theme }}
+          path: out/
+          if-no-files-found: error
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: [version, build]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+          merge-multiple: true
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          awk '/^## /{n++; next} n==1' CHANGELOG.md > notes.md
+          gh release create "$GITHUB_REF_NAME" --title "$GITHUB_REF_NAME" --notes-file notes.md out/*
