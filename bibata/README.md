@@ -300,15 +300,15 @@ Run the `uninstall.bat` script packed with the `.zip` archive
 
 -   Python version 3.7 or higher
 -   [clickgen](https://github.com/ful1e5/clickgen)>=2.1.8 (`pip install clickgen`)
--   [yarn](https://github.com/yarnpkg/yarn)
+-   rsvg-convert (librsvg)
 
 ### Quick start
 
 1. Install [build prerequisites](#prerequisites) on your system
-2. `git clone https://github.com/ful1e5/Bibata_Cursor`
-3. `cd Bibata_Cursor`
-4. `yarn install`
-5. `yarn generate`
+2. `git clone https://github.com/TheElevatedOne/re-cursor`
+3. `cd re-cursor`
+4. `python tools/build.py bibata` (add `--variant Ruby` to build only the themes with Ruby in the name)
+5. The themes lie in `dist/bibata/`.
 6. See [Installing Bibata Cursor](#installing-bibata-cursor).
 
 ### Getting Started
@@ -332,6 +332,10 @@ The process of creating custom cursor themes involves two main steps:
 
 1. Rendering SVG files to PNG files.
 2. Building cursor themes from PNG files.
+
+> In re-cursor the PNG files are made by `tools/build.py` with rsvg-convert, from the colours in `render.json`.
+> `cbmp` and `yarn` are not needed any more: for a colour of your own add an entry to `render.json`. The `cbmp`
+> commands below still work on these SVG files if you have it.
 
 #### Customize Colors
 

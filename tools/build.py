@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build the cursor themes of re-cursor for Linux (XCursor), hyprcursor and Windows.
 
+It replaces the generators of the upstreams (Ruby, shell, yarn).
 Needs rsvg-convert, xcursorgen, ctgen (clickgen 2.2.5) and, for hyprcursor,
 hyprcursor-util with xcur2png. The result lies in <out>/<theme>/{linux,hyprcursor,windows}.
 """
@@ -328,6 +329,8 @@ def main():
     ap.add_argument("--only", default="linux,hyprcursor,windows",
                     help="what to build, separated by commas (default: linux,hyprcursor,windows)")
     ap.add_argument("--variant", default="", help="build only the variants whose folder name contains this")
+    ap.add_argument("--install", type=Path, nargs="?", const=Path.home() / ".local/share/icons", metavar="DIR",
+                    help="copy the Linux and hyprcursor themes to DIR (default: ~/.local/share/icons)")
     ap.add_argument("--work", type=Path, help="folder for the bitmaps; kept, so a stopped build goes on")
     args = ap.parse_args()
     kinds = set(args.only.split(","))
@@ -346,6 +349,11 @@ def main():
         if (out / kind).is_dir():
             add_licence(args.theme, out / kind)
             print(f"{kind}: {sum(1 for p in (out / kind).iterdir() if p.is_dir())} themes in {out / kind}")
+    if args.install:
+        for kind in ("linux", "hyprcursor"):
+            for theme in (p for p in (out / kind).iterdir() if p.is_dir()) if (out / kind).is_dir() else ():
+                shutil.copytree(theme, args.install / theme.name, symlinks=True, dirs_exist_ok=True)
+        print(f"installed to {args.install}")
 
 
 if __name__ == "__main__":

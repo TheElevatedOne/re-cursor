@@ -11,13 +11,13 @@ To install the cursor theme simply copy the compiled theme to your icons
 directory. For local user installation:
 
 ```
-./install.sh
+python ../tools/build.py colloid --only linux --install
 ```
 
 For system-wide installation for all users:
 
 ```
-sudo ./install.sh
+sudo python ../tools/build.py colloid --only linux --install /usr/share/icons
 ```
 
 Then set the theme with your preferred desktop tools.
@@ -31,11 +31,11 @@ the `src/` directory. To build the xcursor theme from the SVG source
 run:
 
 ```
-./build.sh
+python ../tools/build.py colloid
 ```
 
 This will generate the pixmaps and appropriate aliases.
-The freshly compiled cursor theme will be located in `dist/`
+The freshly compiled cursor theme will be located in `../dist/colloid/`
 
 ## Preview
 ![01](preview.png)

@@ -11,18 +11,16 @@ The cursors can also be found under dist/ directory. Copy them to ~/.icons/ (onl
 1. Install dependencies:
 
     - git
-    - make
-    - inkscape
+    - python
+    - rsvg-convert (librsvg)
     - xcursorgen
 
 2. Run the following commands as normal user:
 
     ```
-    git clone https://github.com/varlesh/oreo-cursors.git
-    cd oreo-cursors
-    ruby generator/convert.rb
-    make build
-    sudo make install
+    git clone https://github.com/TheElevatedOne/re-cursor.git
+    cd re-cursor
+    python tools/build.py oreo --only linux --install
     ```
 Note that on a i3 desktop processor, this might take 15 minutes to build all the 20 default cursors.
 
@@ -32,22 +30,22 @@ Note that on a i3 desktop processor, this might take 15 minutes to build all the
 
 1. Install dependencies:
 
-    - inkscape
+    - python
+    - rsvg-convert (librsvg)
     - ctgen, from [clickgen](https://github.com/ful1e5/clickgen): `pip install clickgen`
 
 2. Run the following commands:
 
     ```
-    ruby generator/convert.rb
-    bash build-win.sh
+    python tools/build.py oreo --only windows
     ```
 
-3. Each theme lands in `dist/<theme>-Windows`. Copy the folder to Windows, right-click `install.inf` and choose Install, then pick the scheme in the mouse settings.
+3. Each theme lands in `dist/oreo/windows/<theme>`. Copy the folder to Windows, right-click `install.inf` and choose Install, then pick the scheme in the mouse settings.
 
 ### Generate user defined colours:
 
 1. Install dependencies:
-    - ruby (Minimum version 2.4 is required)
+    - python
 
 2. cd into the generator/ directory.
 
@@ -62,6 +60,6 @@ black_mod = #424242 #FFF #222 0.4
 It's most likely to have some contents in the colours.conf, remove and insert lines according to your likings.
 Do note that if you don't specify the LabelColour, ShadowColour, ShadowOpacity, they will be default to #FFF, #000, 0.3 respectively.
 
-4. Run `ruby convert.rb`. This will convert your colours and map it to the cursors.
+4. Run `python tools/build.py oreo` in the top folder. It reads the colours and builds the cursors.
 
 5. Follow [Manual Install](https://github.com/Souravgoswami/oreo-cursors#manual-install) for build and installation.

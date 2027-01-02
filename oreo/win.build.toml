@@ -1,4 +1,4 @@
-# Windows cursors of Oreo, built by build-win.sh with ctgen (clickgen).
+# Windows cursors of Oreo, built by tools/build.py with ctgen (clickgen).
 # Hotspots are the ones of src/config/*.cursor, for bitmaps of 256 pixels.
 
 [theme]
@@ -7,7 +7,7 @@ comment = 'design by varlesh'
 website = 'https://github.com/varlesh/oreo-cursors'
 
 [config]
-bitmaps_dir = '' # given by build-win.sh with `ctgen -d <path>`
+bitmaps_dir = '' # given by tools/build.py with `ctgen -d <path>`
 out_dir = 'dist'
 platforms = 'windows'
 

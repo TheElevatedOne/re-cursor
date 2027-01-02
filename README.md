@@ -84,12 +84,14 @@ tar -xf re-cursor-vimix-1.0.0-linux.tar.xz -C ~/.local/share/icons
 
 ## Build
 
-`tools/build.py` builds one theme for all three systems into `dist/<theme>/`. It needs `rsvg-convert`, `xcursorgen`,
+`tools/build.py` builds one theme for all three systems into `dist/<theme>/`. It is the one generator for all themes,
+in Python, in place of the Ruby, shell and yarn scripts of the upstreams. It needs `rsvg-convert`, `xcursorgen`,
 `ctgen` (clickgen 2.2.5) and, for hyprcursor, `hyprcursor-util` with `xcur2png`.
 
 ```sh
 python tools/build.py vimix                  # linux, hyprcursor and windows
 python tools/build.py oreo --only linux      # one system
+python tools/build.py layan --install        # and copy to ~/.local/share/icons
 python tools/build.py bibata --variant Ruby  # only the variants with Ruby in the name
 python tools/preview.py                      # the pictures on this page
 ```
