@@ -1,4 +1,8 @@
 # Graphite cursors
+
+> Part of [re-cursor](../README.md). The prebuilt `dist` folders of the upstream are not kept here: take a
+> [release](https://github.com/TheElevatedOne/re-cursor/releases) or build with `python tools/build.py graphite`.
+
 This is an x-cursor theme inspired by [Graphite gtk theme](https://github.com/vinceliuice/Graphite-gtk-theme)
 
 ## Installation

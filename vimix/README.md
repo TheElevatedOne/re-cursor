@@ -1,4 +1,8 @@
 # Vimix cursors
+
+> Part of [re-cursor](../README.md). The prebuilt `dist` folders of the upstream are not kept here: take a
+> [release](https://github.com/TheElevatedOne/re-cursor/releases) or build with `python tools/build.py vimix`.
+
 This is an x-cursor theme inspired by Materia design and
 based on [capitaine-cursors](https://github.com/keeferrourke/capitaine-cursors).
 
