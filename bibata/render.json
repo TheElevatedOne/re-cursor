@@ -291,5 +291,221 @@
       { "match": "#0000FF", "replace": "#FFFFFF" },
       { "match": "#FF0000", "replace": "#3A0A1E" }
     ]
+  },
+  "Bibata-Modern-Amber-Dark": {
+    "dir": "svg/modern",
+    "out": "bitmaps/Bibata-Modern-Amber-Dark",
+    "colors": [
+      { "match": "#00FF00", "replace": "#FF8300" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Modern-Amber-Dark-Right": {
+    "dir": "svg/modern-right",
+    "out": "bitmaps/Bibata-Modern-Amber-Dark-Right",
+    "colors": [
+      { "match": "#00FF00", "replace": "#FF8300" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Modern-Ruby-Dark": {
+    "dir": "svg/modern",
+    "out": "bitmaps/Bibata-Modern-Ruby-Dark",
+    "colors": [
+      { "match": "#00FF00", "replace": "#E5383B" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Modern-Ruby-Dark-Right": {
+    "dir": "svg/modern-right",
+    "out": "bitmaps/Bibata-Modern-Ruby-Dark-Right",
+    "colors": [
+      { "match": "#00FF00", "replace": "#E5383B" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Modern-Emerald-Dark": {
+    "dir": "svg/modern",
+    "out": "bitmaps/Bibata-Modern-Emerald-Dark",
+    "colors": [
+      { "match": "#00FF00", "replace": "#1FAF6B" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Modern-Emerald-Dark-Right": {
+    "dir": "svg/modern-right",
+    "out": "bitmaps/Bibata-Modern-Emerald-Dark-Right",
+    "colors": [
+      { "match": "#00FF00", "replace": "#1FAF6B" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Modern-Sapphire-Dark": {
+    "dir": "svg/modern",
+    "out": "bitmaps/Bibata-Modern-Sapphire-Dark",
+    "colors": [
+      { "match": "#00FF00", "replace": "#2F7BF5" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Modern-Sapphire-Dark-Right": {
+    "dir": "svg/modern-right",
+    "out": "bitmaps/Bibata-Modern-Sapphire-Dark-Right",
+    "colors": [
+      { "match": "#00FF00", "replace": "#2F7BF5" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Modern-Amethyst-Dark": {
+    "dir": "svg/modern",
+    "out": "bitmaps/Bibata-Modern-Amethyst-Dark",
+    "colors": [
+      { "match": "#00FF00", "replace": "#8B5CF6" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Modern-Amethyst-Dark-Right": {
+    "dir": "svg/modern-right",
+    "out": "bitmaps/Bibata-Modern-Amethyst-Dark-Right",
+    "colors": [
+      { "match": "#00FF00", "replace": "#8B5CF6" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Modern-Rose-Dark": {
+    "dir": "svg/modern",
+    "out": "bitmaps/Bibata-Modern-Rose-Dark",
+    "colors": [
+      { "match": "#00FF00", "replace": "#F0568C" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Modern-Rose-Dark-Right": {
+    "dir": "svg/modern-right",
+    "out": "bitmaps/Bibata-Modern-Rose-Dark-Right",
+    "colors": [
+      { "match": "#00FF00", "replace": "#F0568C" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Original-Amber-Dark": {
+    "dir": "svg/original",
+    "out": "bitmaps/Bibata-Original-Amber-Dark",
+    "colors": [
+      { "match": "#00FF00", "replace": "#FF8300" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Original-Amber-Dark-Right": {
+    "dir": "svg/original-right",
+    "out": "bitmaps/Bibata-Original-Amber-Dark-Right",
+    "colors": [
+      { "match": "#00FF00", "replace": "#FF8300" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Original-Ruby-Dark": {
+    "dir": "svg/original",
+    "out": "bitmaps/Bibata-Original-Ruby-Dark",
+    "colors": [
+      { "match": "#00FF00", "replace": "#E5383B" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Original-Ruby-Dark-Right": {
+    "dir": "svg/original-right",
+    "out": "bitmaps/Bibata-Original-Ruby-Dark-Right",
+    "colors": [
+      { "match": "#00FF00", "replace": "#E5383B" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Original-Emerald-Dark": {
+    "dir": "svg/original",
+    "out": "bitmaps/Bibata-Original-Emerald-Dark",
+    "colors": [
+      { "match": "#00FF00", "replace": "#1FAF6B" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Original-Emerald-Dark-Right": {
+    "dir": "svg/original-right",
+    "out": "bitmaps/Bibata-Original-Emerald-Dark-Right",
+    "colors": [
+      { "match": "#00FF00", "replace": "#1FAF6B" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Original-Sapphire-Dark": {
+    "dir": "svg/original",
+    "out": "bitmaps/Bibata-Original-Sapphire-Dark",
+    "colors": [
+      { "match": "#00FF00", "replace": "#2F7BF5" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Original-Sapphire-Dark-Right": {
+    "dir": "svg/original-right",
+    "out": "bitmaps/Bibata-Original-Sapphire-Dark-Right",
+    "colors": [
+      { "match": "#00FF00", "replace": "#2F7BF5" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Original-Amethyst-Dark": {
+    "dir": "svg/original",
+    "out": "bitmaps/Bibata-Original-Amethyst-Dark",
+    "colors": [
+      { "match": "#00FF00", "replace": "#8B5CF6" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Original-Amethyst-Dark-Right": {
+    "dir": "svg/original-right",
+    "out": "bitmaps/Bibata-Original-Amethyst-Dark-Right",
+    "colors": [
+      { "match": "#00FF00", "replace": "#8B5CF6" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Original-Rose-Dark": {
+    "dir": "svg/original",
+    "out": "bitmaps/Bibata-Original-Rose-Dark",
+    "colors": [
+      { "match": "#00FF00", "replace": "#F0568C" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
+  },
+  "Bibata-Original-Rose-Dark-Right": {
+    "dir": "svg/original-right",
+    "out": "bitmaps/Bibata-Original-Rose-Dark-Right",
+    "colors": [
+      { "match": "#00FF00", "replace": "#F0568C" },
+      { "match": "#0000FF", "replace": "#000000" },
+      { "match": "#FF0000", "replace": "#FFFFFF" }
+    ]
   }
 }

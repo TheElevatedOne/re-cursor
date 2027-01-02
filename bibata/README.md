@@ -86,6 +86,18 @@ And with that, my journey in the world of open source began.
     -   **Bibata Modern Amethyst:** Violet and rounded edge bibata cursors.
     -   **Bibata Original Rose:** Pink and sharp edge bibata cursors.
     -   **Bibata Modern Rose:** Pink and rounded edge bibata cursors.
+    -   **Bibata Original Amber Dark:** Yellowish, black border and sharp edge bibata cursors.
+    -   **Bibata Modern Amber Dark:** Yellowish, black border and rounded edge bibata cursors.
+    -   **Bibata Original Ruby Dark:** Red, black border and sharp edge bibata cursors.
+    -   **Bibata Modern Ruby Dark:** Red, black border and rounded edge bibata cursors.
+    -   **Bibata Original Emerald Dark:** Green, black border and sharp edge bibata cursors.
+    -   **Bibata Modern Emerald Dark:** Green, black border and rounded edge bibata cursors.
+    -   **Bibata Original Sapphire Dark:** Blue, black border and sharp edge bibata cursors.
+    -   **Bibata Modern Sapphire Dark:** Blue, black border and rounded edge bibata cursors.
+    -   **Bibata Original Amethyst Dark:** Violet, black border and sharp edge bibata cursors.
+    -   **Bibata Modern Amethyst Dark:** Violet, black border and rounded edge bibata cursors.
+    -   **Bibata Original Rose Dark:** Pink, black border and sharp edge bibata cursors.
+    -   **Bibata Modern Rose Dark:** Pink, black border and rounded edge bibata cursors.
 -   Right Hand
     -   **Bibata Original Amber Right:** Yellowish and sharp edge right-hand bibata cursors.
     -   **Bibata Modern Amber Right:** Yellowish and rounded edge right-hand bibata cursors.
@@ -103,6 +115,18 @@ And with that, my journey in the world of open source began.
     -   **Bibata Modern Amethyst Right:** Violet and rounded edge right-hand bibata cursors.
     -   **Bibata Original Rose Right:** Pink and sharp edge right-hand bibata cursors.
     -   **Bibata Modern Rose Right:** Pink and rounded edge right-hand bibata cursors.
+    -   **Bibata Original Amber Dark Right:** Yellowish, black border and sharp edge right-hand bibata cursors.
+    -   **Bibata Modern Amber Dark Right:** Yellowish, black border and rounded edge right-hand bibata cursors.
+    -   **Bibata Original Ruby Dark Right:** Red, black border and sharp edge right-hand bibata cursors.
+    -   **Bibata Modern Ruby Dark Right:** Red, black border and rounded edge right-hand bibata cursors.
+    -   **Bibata Original Emerald Dark Right:** Green, black border and sharp edge right-hand bibata cursors.
+    -   **Bibata Modern Emerald Dark Right:** Green, black border and rounded edge right-hand bibata cursors.
+    -   **Bibata Original Sapphire Dark Right:** Blue, black border and sharp edge right-hand bibata cursors.
+    -   **Bibata Modern Sapphire Dark Right:** Blue, black border and rounded edge right-hand bibata cursors.
+    -   **Bibata Original Amethyst Dark Right:** Violet, black border and sharp edge right-hand bibata cursors.
+    -   **Bibata Modern Amethyst Dark Right:** Violet, black border and rounded edge right-hand bibata cursors.
+    -   **Bibata Original Rose Dark Right:** Pink, black border and sharp edge right-hand bibata cursors.
+    -   **Bibata Modern Rose Dark Right:** Pink, black border and rounded edge right-hand bibata cursors.
 
 ## Cursor Sizes
 
@@ -179,6 +203,12 @@ And with that, my journey in the world of open source began.
 -   Base Color - `#F0568C`
 -   Outline Color - `#FFFFFF` (White)
 -   Watch Background Color - `#3A0A1E`
+
+### Bibata Dark (Amber, Ruby, Emerald, Sapphire, Amethyst, Rose)
+
+-   Base Color - the one of the colour
+-   Outline Color - `#000000` (Black)
+-   Watch Background Color - `#FFFFFF` (White)
 
 ## How to get it
 
